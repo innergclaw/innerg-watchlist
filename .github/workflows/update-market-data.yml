@@ -3,13 +3,13 @@ name: Update market snapshot
 on:
   workflow_dispatch:
   schedule:
-    # UTC crons. Covers EDT (UTC-4) and EST (UTC-5).
-    - cron: "37 13,14 * * 1-5"
-    - cron: "7,37 14-20 * * 1-5"
-    - cron: "20 20,21 * * 1-5"
-    # Fallback if GitHub drops the 4:20 PM ET close cron (often delayed or skipped).
-    - cron: "30 22 * * 1-5"
-
+    # Two weekday crons after the regular-session close.
+    # 21:37 and 23:20 UTC = 4:37 PM and 6:20 PM ET under EST (UTC-5),
+    # or 5:37 PM and 7:20 PM ET under EDT (UTC-4). Both stay after 4 PM ET
+    # year-round. Off-minute times reduce GitHub schedule-drop risk.
+    # Trimmed from ~18 weekday slots because GitHub was dropping most of them.
+    - cron: "37 21 * * 1-5"
+    - cron: "20 23 * * 1-5"
 
 permissions:
   contents: write
