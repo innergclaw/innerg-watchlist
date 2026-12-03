@@ -13,8 +13,8 @@ const crypto=fs.readFileSync('crypto/index.html','utf8');
 test('market views split one canonical watchlist without overlap',()=>{
   const stockAssets=assetsForView(data.assets,'stocks');
   const cryptoAssets=assetsForView(data.assets,'crypto');
-  assert.equal(stockAssets.length,33);
-  assert.deepEqual(cryptoAssets.map(asset=>asset.symbol),['ZEC','HYPE','BTC','SOL']);
+  assert.equal(stockAssets.length,56);
+  assert.deepEqual(cryptoAssets.map(asset=>asset.symbol),[]);
   assert.equal(stockAssets.length+cryptoAssets.length,data.assets.length);
   assert.ok(stockAssets.every(asset=>asset.assetType!=='Crypto'));
 });
@@ -36,7 +36,7 @@ test('HYPE market update card and its chart links are gone',()=>{
   for(const html of [home,stocks,crypto]){
     assert.doesNotMatch(html,/Open HYPE chart|hype-chart-title|HYPE enters price discovery|Loading the latest HYPE/);
   }
-  assert.ok(data.assets.some(asset=>asset.symbol==='HYPE'),'HYPE stays on the watchlist itself');
+  assert.ok(!data.assets.some(asset=>asset.symbol==='HYPE'),'HYPE left the watchlist in the Trading Desk 56 swap');
 });
 
 test('every remaining market update validates, escapes, and links to the shared chart',()=>{

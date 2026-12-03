@@ -34,15 +34,15 @@ test('monotone path is one smooth continuous curve',()=>{
   assert.equal(monotonePath([]),'');
 });
 test('one ticker shows price, several show percent change',()=>{
-  const single=seriesSet(data.assets,['ZEC'],'week');
+  const single=seriesSet(data.assets,['AMD'],'week');
   assert.equal(single.mode,'price');
-  const multi=seriesSet(data.assets,['ZEC','BTC','SOL'],'week');
+  const multi=seriesSet(data.assets,['AMD','STX','ANT'],'week');
   assert.equal(multi.mode,'percent');
   assert.equal(multi.series.length,3);
   for(const s of multi.series)assert.ok(Math.abs(s.points[0][1])<1e-9);
 });
 test('plot follows the line-charts-4 look',()=>{
-  const set=seriesSet(data.assets,['ZEC','BTC'],'week');
+  const set=seriesSet(data.assets,['AMD','STX'],'week');
   const svg=plotMarkup(set,'week',640,280);
   assert.match(svg,/class="line-grid"/);
   assert.doesNotMatch(svg,/<circle/);
@@ -58,12 +58,12 @@ test('plot follows the line-charts-4 look',()=>{
   assert.match(plotMarkup(seriesSet(data.assets,['NONE'],'week'),'week',640,280),/No recorded prices/);
 });
 test('card offers categories, tickers, periods as pressable buttons',()=>{
-  const html=cardMarkup({category:'crypto',symbols:['ZEC'],period:'week'},data.assets,data.sectors);
+  const html=cardMarkup({category:'ai-compute',symbols:['AMD'],period:'week'},data.assets,data.sectors);
   assert.match(html,/data-category="all"/);
-  for(const s of data.sectors)assert.match(html,new RegExp(`data-category="${s.id}"`));
-  for(const sym of ['ZEC','HYPE','BTC','SOL'])assert.match(html,new RegExp(`data-symbol="${sym}"`));
+  for(const s of data.sectors){const used=data.assets.some(x=>x.sector===s.id);(used?assert.match:assert.doesNotMatch)(html,new RegExp(`data-category="${s.id}"`));}assert.doesNotMatch(html,/data-category="crypto"/);
+  for(const sym of ['AMD','STX','ANT'])assert.match(html,new RegExp(`data-symbol="${sym}"`));
   assert.doesNotMatch(html,/data-symbol="VOO"/);
-  assert.match(html,/data-symbol="ZEC"[^>]*aria-pressed="true"/);
+  assert.match(html,/data-symbol="AMD"[^>]*aria-pressed="true"/);
   assert.match(html,/class="line-plot" tabindex="0"/);
   assert.match(html,/aria-live="polite"/);
   assert.doesNotMatch(html,/\bAI\b/);

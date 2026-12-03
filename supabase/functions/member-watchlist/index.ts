@@ -12,27 +12,37 @@ const sectors = [
   { id: "crypto", name: "Crypto" },
   { id: "energy", name: "Energy + Commodities" },
   { id: "materials", name: "Agriculture + Materials" },
+  { id: "industrials", name: "Industrials + Cyclicals" },
   { id: "core-funds", name: "Core Funds" },
 ];
+// Keep in step with ASSETS in scripts/update_market_data.py (the Robinhood Trading Desk 56).
 const assets = [
   ["SKHY", "SK hynix ADR", "ai-compute", "SKHY"],
   ["ARM", "Arm Holdings", "ai-compute", "ARM"],
-  ["DRAM", "Themes Generative AI ETF", "ai-compute", "DRAM"],
+  ["DRAM", "Roundhill Memory ETF", "ai-compute", "DRAM"],
   ["IREN", "IREN Limited", "ai-compute", "IREN"],
   ["MRVL", "Marvell Technology", "ai-compute", "MRVL"],
   ["CRWV", "CoreWeave", "ai-compute", "CRWV"],
   ["WDC", "Western Digital", "ai-compute", "WDC"],
+  ["STM", "STMicroelectronics", "ai-compute", "STM"],
+  ["STX", "Seagate Technology", "ai-compute", "STX"],
+  ["ANT", "Anthropic", "ai-compute", "ANT"],
+  ["AMD", "Advanced Micro Devices", "ai-compute", "AMD"],
   ["HOOD", "Robinhood Markets", "platforms", "HOOD"],
   ["OPEN", "Opendoor Technologies", "platforms", "OPEN"],
-  ["ZEC", "Zcash", "crypto", "ZEC-USD"],
-  ["HYPE", "Hyperliquid", "crypto", "HYPE"],
-  ["BTC", "Bitcoin", "crypto", "BTC-USD"],
-  ["SOL", "Solana", "crypto", "SOL-USD"],
+  ["SCHW", "Charles Schwab", "platforms", "SCHW"],
+  ["NET", "Cloudflare", "platforms", "NET"],
+  ["CIBR", "First Trust NASDAQ Cybersecurity ETF", "platforms", "CIBR"],
+  ["APP", "AppLovin", "platforms", "APP"],
+  ["MSTR", "Strategy", "platforms", "MSTR"],
+  ["PURR", "Hyperliquid Strategies", "platforms", "PURR"],
   ["USO", "United States Oil Fund", "energy", "USO"],
   ["GSG", "iShares S&P GSCI Commodity Trust", "energy", "GSG"],
   ["OXY", "Occidental Petroleum", "energy", "OXY"],
   ["MTDR", "Matador Resources", "energy", "MTDR"],
   ["COP", "ConocoPhillips", "energy", "COP"],
+  ["AMLP", "Alerian MLP ETF", "energy", "AMLP"],
+  ["NLR", "VanEck Uranium and Nuclear ETF", "energy", "NLR"],
   ["CORN", "Teucrium Corn Fund", "materials", "CORN"],
   ["CANE", "Teucrium Sugar Fund", "materials", "CANE"],
   ["EMN", "Eastman Chemical", "materials", "EMN"],
@@ -40,12 +50,29 @@ const assets = [
   ["OLN", "Olin Corporation", "materials", "OLN"],
   ["NTR", "Nutrien", "materials", "NTR"],
   ["MOS", "The Mosaic Company", "materials", "MOS"],
+  ["ALGT", "Allegiant Travel", "industrials", "ALGT"],
+  ["BHE", "Benchmark Electronics", "industrials", "BHE"],
+  ["CECO", "CECO Environmental", "industrials", "CECO"],
+  ["PAVE", "Global X U.S. Infrastructure Development ETF", "industrials", "PAVE"],
+  ["IYT", "iShares U.S. Transportation ETF", "industrials", "IYT"],
+  ["GRID", "First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF", "industrials", "GRID"],
+  ["ASTS", "AST SpaceMobile", "industrials", "ASTS"],
+  ["RKLB", "Rocket Lab", "industrials", "RKLB"],
+  ["SPCX", "SpaceX (Space Exploration Technologies)", "industrials", "SPCX"],
+  ["SGI", "Somnigroup International", "industrials", "SGI"],
+  ["IYZ", "iShares U.S. Telecommunications ETF", "industrials", "IYZ"],
+  ["PHO", "Invesco Water Resources ETF", "industrials", "PHO"],
+  ["XLU", "Utilities Select Sector SPDR Fund", "industrials", "XLU"],
+  ["CUE", "Cue Biopharma", "industrials", "CUE"],
+  ["KYMR", "Kymera Therapeutics", "industrials", "KYMR"],
   ["SCHD", "Schwab U.S. Dividend Equity ETF", "core-funds", "SCHD"],
   ["VOO", "Vanguard S&P 500 ETF", "core-funds", "VOO"],
   ["QQQ", "Invesco QQQ Trust", "core-funds", "QQQ"],
   ["VTV", "Vanguard Value ETF", "core-funds", "VTV"],
   ["VTI", "Vanguard Total Stock Market ETF", "core-funds", "VTI"],
-  ["FXAIX", "Fidelity 500 Index Fund", "core-funds", "FXAIX"],
+  ["QQQM", "Invesco NASDAQ 100 ETF", "core-funds", "QQQM"],
+  ["MN", "Corgi MANGOS ETF", "core-funds", "MN"],
+  ["ZCSH", "The Zcash ETF", "core-funds", "ZCSH"],
 ] as const;
 
 const clean = (value: unknown) => {
@@ -95,40 +122,10 @@ async function yahooAsset(symbol: string, name: string, sector: string, provider
   };
 }
 
-async function hyperliquidAsset(symbol: string, name: string, sector: string, providerSymbol: string) {
-  const now = Date.now();
-  const response = await fetch("https://api.hyperliquid.xyz/info", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ type: "candleSnapshot", req: { coin: providerSymbol, interval: "1d", startTime: now - 370 * 86400000, endTime: now } }),
-  });
-  if (!response.ok) throw new Error(`Hyperliquid returned ${response.status}`);
-  const candles = await response.json();
-  const points: Array<[number, number]> = candles.map((item: Record<string, string>) => [Number(item.t) / 1000, Number(item.c)]);
-  if (!points.length) throw new Error(`No ${providerSymbol} history returned`);
-  const current = points.at(-1)![1];
-  const highs = candles.map((item: Record<string, string>) => Number(item.h));
-  const lows = candles.map((item: Record<string, string>) => Number(item.l));
-  const nowSeconds = Math.floor(now / 1000);
-  return {
-    symbol, name, sector, price: current, currency: "USD",
-    dayHigh: highs.at(-1), dayLow: lows.at(-1), yearHigh: Math.max(...highs), yearLow: Math.min(...lows),
-    weekSeries: points.slice(-7).map(([, close]) => close),
-    returns: {
-      day: change(current, points.at(-2)?.[1] ?? null),
-      week: change(current, priorClose(points, nowSeconds - 7 * 86400)),
-      month: change(current, priorClose(points, nowSeconds - 30 * 86400)),
-    },
-    historySessions: points.length,
-    status: "ok",
-  };
-}
-
 async function refreshSnapshot(previous: Record<string, unknown> | null) {
   const previousAssets = new Map(((previous?.assets as Array<Record<string, unknown>>) ?? []).map((item) => [item.symbol, item]));
   const nextAssets = await Promise.all(assets.map(async ([symbol, name, sector, provider]) => {
     try {
-      if (symbol === "HYPE") return await hyperliquidAsset(symbol, name, sector, provider);
       return await yahooAsset(symbol, name, sector, provider);
     } catch (error) {
       const fallback = previousAssets.get(symbol);
@@ -147,7 +144,7 @@ async function refreshSnapshot(previous: Record<string, unknown> | null) {
   return {
     generatedAt: new Date().toISOString(),
     marketLabel: "Private member snapshot",
-    sources: ["Yahoo Finance chart data", "Hyperliquid public API"],
+    sources: ["Yahoo Finance chart data"],
     sectors,
     assets: nextAssets,
     leaders,
