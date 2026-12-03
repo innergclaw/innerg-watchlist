@@ -30,25 +30,30 @@ SECTORS = [
 ASSETS = [
     ("SKHY", "SK hynix ADR", "ai-compute", "SKHY"),
     ("ARM", "Arm Holdings", "ai-compute", "ARM"),
-    ("DRAM", "Themes Generative AI ETF", "ai-compute", "DRAM"),
+    ("DRAM", "Roundhill Memory ETF", "ai-compute", "DRAM"),
     ("IREN", "IREN Limited", "ai-compute", "IREN"),
     ("MRVL", "Marvell Technology", "ai-compute", "MRVL"),
     ("CRWV", "CoreWeave", "ai-compute", "CRWV"),
     ("WDC", "Western Digital", "ai-compute", "WDC"),
     ("STM", "STMicroelectronics", "ai-compute", "STM"),
+    ("STX", "Seagate Technology", "ai-compute", "STX"),
+    ("ANT", "Anthropic", "ai-compute", "ANT"),
+    ("AMD", "Advanced Micro Devices", "ai-compute", "AMD"),
     ("HOOD", "Robinhood Markets", "platforms", "HOOD"),
     ("OPEN", "Opendoor Technologies", "platforms", "OPEN"),
-    ("ASST", "Strive", "platforms", "ASST"),
-    ("ZEC", "Zcash", "crypto", "ZEC-USD"),
-    ("HYPE", "Hyperliquid", "crypto", "HYPE"),
-    ("BTC", "Bitcoin", "crypto", "BTC-USD"),
-    ("SOL", "Solana", "crypto", "SOL-USD"),
+    ("SCHW", "Charles Schwab", "platforms", "SCHW"),
+    ("NET", "Cloudflare", "platforms", "NET"),
+    ("CIBR", "First Trust NASDAQ Cybersecurity ETF", "platforms", "CIBR"),
+    ("APP", "AppLovin", "platforms", "APP"),
+    ("MSTR", "Strategy", "platforms", "MSTR"),
+    ("PURR", "Hyperliquid Strategies", "platforms", "PURR"),
     ("USO", "United States Oil Fund", "energy", "USO"),
     ("GSG", "iShares S&P GSCI Commodity Trust", "energy", "GSG"),
     ("OXY", "Occidental Petroleum", "energy", "OXY"),
     ("MTDR", "Matador Resources", "energy", "MTDR"),
     ("COP", "ConocoPhillips", "energy", "COP"),
-    ("HAFN", "Hafnia Limited", "energy", "HAFN"),
+    ("AMLP", "Alerian MLP ETF", "energy", "AMLP"),
+    ("NLR", "VanEck Uranium and Nuclear ETF", "energy", "NLR"),
     ("CORN", "Teucrium Corn Fund", "materials", "CORN"),
     ("CANE", "Teucrium Sugar Fund", "materials", "CANE"),
     ("EMN", "Eastman Chemical", "materials", "EMN"),
@@ -59,16 +64,36 @@ ASSETS = [
     ("ALGT", "Allegiant Travel", "industrials", "ALGT"),
     ("BHE", "Benchmark Electronics", "industrials", "BHE"),
     ("CECO", "CECO Environmental", "industrials", "CECO"),
+    ("PAVE", "Global X U.S. Infrastructure Development ETF", "industrials", "PAVE"),
+    ("IYT", "iShares U.S. Transportation ETF", "industrials", "IYT"),
+    ("GRID", "First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF", "industrials", "GRID"),
+    ("ASTS", "AST SpaceMobile", "industrials", "ASTS"),
+    ("RKLB", "Rocket Lab", "industrials", "RKLB"),
+    ("SPCX", "SpaceX (Space Exploration Technologies)", "industrials", "SPCX"),
+    ("SGI", "Somnigroup International", "industrials", "SGI"),
+    ("IYZ", "iShares U.S. Telecommunications ETF", "industrials", "IYZ"),
+    ("PHO", "Invesco Water Resources ETF", "industrials", "PHO"),
+    ("XLU", "Utilities Select Sector SPDR Fund", "industrials", "XLU"),
+    ("CUE", "Cue Biopharma", "industrials", "CUE"),
+    ("KYMR", "Kymera Therapeutics", "industrials", "KYMR"),
     ("SCHD", "Schwab U.S. Dividend Equity ETF", "core-funds", "SCHD"),
     ("VOO", "Vanguard S&P 500 ETF", "core-funds", "VOO"),
     ("QQQ", "Invesco QQQ Trust", "core-funds", "QQQ"),
     ("VTV", "Vanguard Value ETF", "core-funds", "VTV"),
     ("VTI", "Vanguard Total Stock Market ETF", "core-funds", "VTI"),
-    ("FXAIX", "Fidelity 500 Index Fund", "core-funds", "FXAIX"),
+    ("QQQM", "Invesco NASDAQ 100 ETF", "core-funds", "QQQM"),
+    ("MN", "Corgi MANGOS ETF", "core-funds", "MN"),
+    ("ZCSH", "The Zcash ETF", "core-funds", "ZCSH"),
 ]
 
-ETF_SYMBOLS = {"DRAM", "USO", "GSG", "CORN", "CANE", "SCHD", "VOO", "QQQ", "VTV", "VTI"}
-MUTUAL_FUND_SYMBOLS = {"FXAIX"}
+# The public list mirrors the Robinhood Trading Desk 56. The crypto sector stays
+# defined but empty on purpose. ZCSH is a fund that holds Zcash, so it sits in
+# core-funds as an ETF; asset_type() only returns "Crypto" for the crypto sector.
+ETF_SYMBOLS = {
+    "DRAM", "USO", "GSG", "CORN", "CANE", "SCHD", "VOO", "QQQ", "VTV", "VTI",
+    "PAVE", "AMLP", "IYT", "IYZ", "CIBR", "GRID", "NLR", "PHO", "XLU", "QQQM", "MN", "ZCSH",
+}
+MUTUAL_FUND_SYMBOLS: set[str] = set()
 SECTOR_NAMES = {sector["id"]: sector["name"] for sector in SECTORS}
 
 
@@ -197,37 +222,6 @@ def yahoo_asset(symbol, name, sector, provider_symbol):
     }
 
 
-def hyperliquid_asset(symbol, name, sector, provider_symbol):
-    now_ms = int(time.time() * 1000)
-    candles = request_json("https://api.hyperliquid.xyz/info", {
-        "type": "candleSnapshot",
-        "req": {"coin": provider_symbol, "interval": "1d", "startTime": now_ms - 370 * 86400000, "endTime": now_ms},
-    })
-    points = [(int(item["t"]) // 1000, clean(item["c"])) for item in candles]
-    current = points[-1][1]
-    highs = [clean(item["h"]) for item in candles]
-    lows = [clean(item["l"]) for item in candles]
-    intraday = []
-    try:
-        recent = request_json("https://api.hyperliquid.xyz/info", {"type": "candleSnapshot", "req": {"coin": provider_symbol, "interval": "5m", "startTime": now_ms - 86400000, "endTime": now_ms}})
-        intraday = [(int(item["t"]) // 1000, clean(item["c"])) for item in recent]
-    except Exception as exc:
-        print(f"{symbol}: intraday unavailable ({type(exc).__name__})")
-    return {
-        "symbol": symbol, "name": name, "sector": sector, "price": current, "currency": "USD",
-        **identity(symbol, sector),
-        "dayHigh": highs[-1], "dayLow": lows[-1], "yearHigh": max(highs), "yearLow": min(lows),
-        "weekSeries": [round(point[1], 6) for point in points[-7:]],
-        "charts": history_charts(points, intraday, True),
-        "returns": {
-            "day": change(current, points[-2][1] if len(points) > 1 else None),
-            "week": change(current, prior_close(points, now_ms // 1000 - 7 * 86400)),
-            "month": change(current, prior_close(points, now_ms // 1000 - 30 * 86400)),
-        },
-        "historySessions": len(points), "status": "ok",
-    }
-
-
 def unavailable(symbol, name, sector, message):
     return {
         "symbol": symbol, "name": name, "sector": sector, "price": None, "currency": "USD",
@@ -244,10 +238,7 @@ def main():
     assets = []
     for symbol, name, sector, provider_symbol in ASSETS:
         try:
-            if symbol == "HYPE":
-                item = hyperliquid_asset(symbol, name, sector, provider_symbol)
-            else:
-                item = yahoo_asset(symbol, name, sector, provider_symbol)
+            item = yahoo_asset(symbol, name, sector, provider_symbol)
         except Exception as exc:
             item = unavailable(symbol, name, sector, str(exc))
         assets.append(item)
@@ -287,7 +278,7 @@ def main():
     payload = {
         "generatedAt": now.isoformat().replace("+00:00", "Z"),
         "marketLabel": "Latest scheduled snapshot",
-        "sources": ["Yahoo Finance chart data", "Hyperliquid public API"],
+        "sources": ["Yahoo Finance chart data"],
         "sectors": SECTORS,
         "assets": assets,
         "leaders": leaders,

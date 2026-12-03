@@ -1,6 +1,6 @@
 # INNERG Market Pulse
 
-Public research page for the Home Base ecosystem. All 37 assets across seven sectors are available without login or payment. The page does not load Supabase Auth or call checkout. Paid INNERG ID membership, private videos, and other ecosystem access are unchanged.
+Public research page for the Home Base ecosystem. All 56 assets across six active sectors (the Robinhood Trading Desk 56) are available without login or payment. The crypto view is intentionally empty; ZCSH, a fund that holds Zcash, is tracked as an ETF under Core Funds. The page does not load Supabase Auth or call checkout. Paid INNERG ID membership, private videos, and other ecosystem access are unchanged.
 
 The public weekly setup watch highlights STM, ALGT, BHE, and CECO for the week of September 14, 2026. Each setup shows a conditional entry trigger, the next checkpoint, and a support zone. These levels start a review. They do not place a trade or promise a result.
 
@@ -8,11 +8,11 @@ Public name: INNERG Market Pulse. Tagline: What moved. What matters. What I'm wa
 
 ## Data
 
-`scripts/update_market_data.py` collects Yahoo Finance chart data and Hyperliquid public data into `data/watchlist.json`. The existing GitHub Actions schedule refreshes the file about every 30 minutes during U.S. weekday market hours. The page checks the published file every 60 seconds while visible. Refresh data checks that file; it does not request a new trade quote. This is scheduled data, not a real-time feed.
+`scripts/update_market_data.py` collects Yahoo Finance chart data into `data/watchlist.json`. The existing GitHub Actions schedule refreshes the file about every 30 minutes during U.S. weekday market hours. The page checks the published file every 60 seconds while visible. Refresh data checks that file; it does not request a new trade quote. This is scheduled data, not a real-time feed.
 
 Missing data stays unavailable. Snapshots older than 48 hours are labeled. All price points and change windows remain visible through cards, search, sector filters, and sort within each sector. Each chart has an independent scale. Percentage changes exclude dividends. The latest daily point may be incomplete.
 
-Each tracked asset has two public tags. The category tag matches the seven watchlist sectors. The asset-type tag identifies a Stock, ETF, Mutual Fund, or Crypto asset.
+Each tracked asset has two public tags. The category tag matches the seven watchlist sector definitions; six currently hold assets and the crypto sector is empty. The asset-type tag identifies a Stock, ETF, Mutual Fund, or Crypto asset.
 
 Charts support 1D, 1W, and 30D views on both asset cards and weekly movers. 1D uses five-minute samples from the latest regular stock session or the latest 24 hours for crypto. Week and month use dated daily samples over the last 7 or 30 calendar days. Drag the plot or use the native slider; arrow keys move one point and Home/End select endpoints. Readouts show actual recorded samples, never interpolated prices. Intraday times use Eastern time; daily dates use UTC to preserve provider day boundaries. Assets without usable intraday history show an unavailable state. Period and selected timestamp survive filtering and data refresh. Automatic refresh waits while a chart control has focus.
 

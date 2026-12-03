@@ -30,11 +30,14 @@ ALIASES = {
     'VOO': ['VOO', 'Vanguard S&P 500'], 'QQQ': ['QQQ', 'Invesco QQQ'],
     'VTV': ['VTV', 'Vanguard Value ETF'], 'VTI': ['VTI', 'Vanguard Total Stock Market'],
     'FXAIX': ['FXAIX', 'Fidelity 500 Index'],
+    # Names that are also common words need explicit aliases.
+    'MSTR': ['MicroStrategy', 'Strategy Inc'], 'ANT': ['Anthropic'], 'APP': ['AppLovin'], 'NET': ['Cloudflare'],
+    'AMD': ['Advanced Micro Devices', 'AMD'], 'SPCX': ['SpaceX'], 'PURR': ['Hyperliquid Strategies'],
 }
 HOSTS = {'coindesk.com', 'globenewswire.com', 'reuters.com', 'apnews.com', 'cnbc.com', 'bloomberg.com', 'wsj.com', 'ft.com', 'barrons.com', 'marketwatch.com', 'investopedia.com', 'nasdaq.com', 'businesswire.com', 'prnewswire.com', 'investing.com', 'benzinga.com', 'fool.com', 'seekingalpha.com', 'etf.com', 'etftrends.com', 'etfdb.com', 'finance.yahoo.com', 'decrypt.co', 'theblock.co', 'newsroom.arm.com', 'hafnia.com', 'news.skhynix.com', 'digitimes.com'}
 HOSTS.update({'tipranks.com', 'theguardian.com', 'cointelegraph.com'})
 CRYPTO_TAGS = {'ZEC':'zcash', 'HYPE':'hyperliquid', 'BTC':'bitcoin', 'SOL':'solana'}
-ETF_SYMBOLS = {'DRAM','USO','GSG','CORN','CANE','SCHD','VOO','QQQ','VTV','VTI'}
+ETF_SYMBOLS = {'DRAM','USO','GSG','CORN','CANE','SCHD','VOO','QQQ','VTV','VTI','PAVE','AMLP','IYT','IYZ','CIBR','GRID','NLR','PHO','XLU','QQQM','MN','ZCSH'}
 QUOTED = r'"(?:\\.|[^"\\])*"'
 
 def parse_date(value):
