@@ -39,6 +39,10 @@ ASSETS = [
     ("HOOD", "Robinhood Markets", "platforms", "HOOD"),
     ("OPEN", "Opendoor Technologies", "platforms", "OPEN"),
     ("ASST", "Strive", "platforms", "ASST"),
+    # Watch slot with a pullback plan, not a buy signal. Still +26% over the 20-day MA; plan entry near 132.51 (the 20-day MA). Research only, not financial advice. Added after the Dec 3 2026 cybersecurity sector pop.
+    ("FTNT", "Fortinet", "platforms", "FTNT"),
+    # Watch slot with a pullback entry plan, not a chase. Rich valuation (EV/sales about 42); plan entry near 227.76 (the 20-day MA). Research only, not financial advice. Added after the Dec 3 2026 cybersecurity sector pop.
+    ("CRWD", "CrowdStrike", "platforms", "CRWD"),
     ("ZEC", "Zcash", "crypto", "ZEC-USD"),
     ("HYPE", "Hyperliquid", "crypto", "HYPE"),
     ("BTC", "Bitcoin", "crypto", "BTC-USD"),
