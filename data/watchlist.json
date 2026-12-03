@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:10:42.708393Z",
+  "generatedAt": "2026-12-03T21:40:30.436740Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -554,7 +554,7 @@
             ],
             [
               1796310000,
-              178.029999
+              178.070007
             ],
             [
               1796310300,
@@ -822,7 +822,7 @@
             ],
             [
               1796330100,
-              179.044998
+              178.979996
             ],
             [
               1796330400,
@@ -977,7 +977,7 @@
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
       "sector": "ai-compute",
-      "price": 44.43,
+      "price": 44.57,
       "assetType": "ETF",
       "category": "AI + Compute",
       "currency": "USD",
@@ -992,7 +992,7 @@
         40.93,
         42.880001,
         41.959999,
-        44.43
+        44.57
       ],
       "charts": {
         "day": {
@@ -1119,7 +1119,7 @@
             ],
             [
               1796317200,
-              44.619999
+              44.625
             ],
             [
               1796317500,
@@ -1307,7 +1307,11 @@
             ],
             [
               1796331300,
-              44.43
+              44.439999
+            ],
+            [
+              1796331600,
+              44.57
             ]
           ],
           "label": "Latest trading session",
@@ -1333,7 +1337,7 @@
             ],
             [
               1796308200,
-              44.43
+              44.57
             ]
           ],
           "label": "Past 7 calendar days",
@@ -1423,7 +1427,7 @@
             ],
             [
               1796308200,
-              44.43
+              44.57
             ]
           ],
           "label": "Past 30 calendar days",
@@ -1431,9 +1435,9 @@
         }
       },
       "returns": {
-        "day": 5.887,
-        "week": 27.5624,
-        "month": -6.738
+        "day": 6.22,
+        "week": 27.9644,
+        "month": -6.4442
       },
       "historySessions": 170,
       "status": "ok"
@@ -2430,7 +2434,7 @@
             ],
             [
               1796310300,
-              52.880001
+              52.921299
             ],
             [
               1796310600,
@@ -3318,7 +3322,7 @@
       "symbol": "STM",
       "name": "STMicroelectronics",
       "sector": "ai-compute",
-      "price": 44.815,
+      "price": 44.82,
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
@@ -3333,7 +3337,7 @@
         41.669998,
         43.48,
         42.369999,
-        44.814999
+        44.82
       ],
       "charts": {
         "day": {
@@ -3648,7 +3652,11 @@
             ],
             [
               1796331300,
-              44.814999
+              44.810001
+            ],
+            [
+              1796331600,
+              44.82
             ]
           ],
           "label": "Latest trading session",
@@ -3674,7 +3682,7 @@
             ],
             [
               1796308200,
-              44.814999
+              44.82
             ]
           ],
           "label": "Past 7 calendar days",
@@ -3764,7 +3772,7 @@
             ],
             [
               1796308200,
-              44.814999
+              44.82
             ]
           ],
           "label": "Past 30 calendar days",
@@ -3772,9 +3780,9 @@
         }
       },
       "returns": {
-        "day": 5.771,
-        "week": 12.7989,
-        "month": -7.6741
+        "day": 5.782,
+        "week": 12.8115,
+        "month": -7.6638
       },
       "historySessions": 252,
       "status": "ok"
@@ -4350,7 +4358,7 @@
             ],
             [
               1796313900,
-              121.43
+              121.457001
             ],
             [
               1796314200,
@@ -4681,7 +4689,7 @@
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
-      "dayHigh": 492.69,
+      "dayHigh": 492.68,
       "dayLow": 465.025,
       "yearHigh": 658.52,
       "yearLow": 188.22,
@@ -6084,7 +6092,7 @@
       "symbol": "SCHW",
       "name": "Charles Schwab",
       "sector": "platforms",
-      "price": 90.51,
+      "price": 90.53,
       "assetType": "Stock",
       "category": "Platforms + Fintech",
       "currency": "USD",
@@ -6099,7 +6107,7 @@
         93.82,
         93.5,
         92.360001,
-        90.510002
+        90.529999
       ],
       "charts": {
         "day": {
@@ -6418,7 +6426,7 @@
             ],
             [
               1796331600,
-              90.510002
+              90.529999
             ]
           ],
           "label": "Latest trading session",
@@ -6444,7 +6452,7 @@
             ],
             [
               1796308200,
-              90.510002
+              90.529999
             ]
           ],
           "label": "Past 7 calendar days",
@@ -6534,7 +6542,7 @@
             ],
             [
               1796308200,
-              90.510002
+              90.529999
             ]
           ],
           "label": "Past 30 calendar days",
@@ -6542,9 +6550,9 @@
         }
       },
       "returns": {
-        "day": -2.003,
-        "week": -3.1461,
-        "month": 1.3777
+        "day": -1.981,
+        "week": -3.1247,
+        "month": 1.4001
       },
       "historySessions": 252,
       "status": "ok"
@@ -6553,7 +6561,7 @@
       "symbol": "NET",
       "name": "Cloudflare",
       "sector": "platforms",
-      "price": 373.66,
+      "price": 373.65,
       "assetType": "Stock",
       "category": "Platforms + Fintech",
       "currency": "USD",
@@ -6568,7 +6576,7 @@
         331.75,
         332.5,
         329.980011,
-        373.660004
+        373.649994
       ],
       "charts": {
         "day": {
@@ -6883,7 +6891,11 @@
             ],
             [
               1796331300,
-              373.660004
+              373.549988
+            ],
+            [
+              1796331600,
+              373.649994
             ]
           ],
           "label": "Latest trading session",
@@ -6909,7 +6921,7 @@
             ],
             [
               1796308200,
-              373.660004
+              373.649994
             ]
           ],
           "label": "Past 7 calendar days",
@@ -6999,7 +7011,7 @@
             ],
             [
               1796308200,
-              373.660004
+              373.649994
             ]
           ],
           "label": "Past 30 calendar days",
@@ -7007,9 +7019,9 @@
         }
       },
       "returns": {
-        "day": 13.237,
-        "week": 31.8955,
-        "month": 36.5617
+        "day": 13.234,
+        "week": 31.892,
+        "month": 36.558
       },
       "historySessions": 252,
       "status": "ok"
@@ -8894,7 +8906,7 @@
       "symbol": "USO",
       "name": "United States Oil Fund",
       "sector": "energy",
-      "price": 140.23,
+      "price": 140.18,
       "assetType": "ETF",
       "category": "Energy + Commodities",
       "currency": "USD",
@@ -8909,7 +8921,7 @@
         137.470001,
         143.550003,
         145.460007,
-        140.229996
+        140.179993
       ],
       "charts": {
         "day": {
@@ -9224,7 +9236,11 @@
             ],
             [
               1796331300,
-              140.229996
+              140.240005
+            ],
+            [
+              1796331600,
+              140.179993
             ]
           ],
           "label": "Latest trading session",
@@ -9250,7 +9266,7 @@
             ],
             [
               1796308200,
-              140.229996
+              140.179993
             ]
           ],
           "label": "Past 7 calendar days",
@@ -9340,7 +9356,7 @@
             ],
             [
               1796308200,
-              140.229996
+              140.179993
             ]
           ],
           "label": "Past 30 calendar days",
@@ -9348,9 +9364,9 @@
         }
       },
       "returns": {
-        "day": -3.595,
-        "week": 0.243,
-        "month": -11.3422
+        "day": -3.63,
+        "week": 0.2073,
+        "month": -11.3738
       },
       "historySessions": 252,
       "status": "ok"
@@ -9685,7 +9701,11 @@
             ],
             [
               1796331300,
-              32.904999
+              32.900002
+            ],
+            [
+              1796331600,
+              32.900002
             ]
           ],
           "label": "Latest trading session",
@@ -9820,7 +9840,7 @@
       "symbol": "OXY",
       "name": "Occidental Petroleum",
       "sector": "energy",
-      "price": 55.01,
+      "price": 55.0,
       "assetType": "Stock",
       "category": "Energy + Commodities",
       "currency": "USD",
@@ -9835,7 +9855,7 @@
         55.130001,
         55.860001,
         56.080002,
-        55.009998
+        55.0
       ],
       "charts": {
         "day": {
@@ -10151,6 +10171,10 @@
             [
               1796331300,
               55.009998
+            ],
+            [
+              1796331600,
+              55.0
             ]
           ],
           "label": "Latest trading session",
@@ -10176,7 +10200,7 @@
             ],
             [
               1796308200,
-              55.009998
+              55.0
             ]
           ],
           "label": "Past 7 calendar days",
@@ -10266,7 +10290,7 @@
             ],
             [
               1796308200,
-              55.009998
+              55.0
             ]
           ],
           "label": "Past 30 calendar days",
@@ -10274,9 +10298,9 @@
         }
       },
       "returns": {
-        "day": -1.908,
-        "week": 1.9648,
-        "month": -8.9691
+        "day": -1.926,
+        "week": 1.9462,
+        "month": -8.9856
       },
       "historySessions": 252,
       "status": "ok"
@@ -10285,7 +10309,7 @@
       "symbol": "MTDR",
       "name": "Matador Resources",
       "sector": "energy",
-      "price": 48.5,
+      "price": 48.49,
       "assetType": "Stock",
       "category": "Energy + Commodities",
       "currency": "USD",
@@ -10300,7 +10324,7 @@
         49.18,
         50.669998,
         50.470001,
-        48.5
+        48.490002
       ],
       "charts": {
         "day": {
@@ -10615,11 +10639,11 @@
             ],
             [
               1796331300,
-              48.5
+              48.509998
             ],
             [
               1796331600,
-              48.5
+              48.490002
             ]
           ],
           "label": "Latest trading session",
@@ -10645,7 +10669,7 @@
             ],
             [
               1796308200,
-              48.5
+              48.490002
             ]
           ],
           "label": "Past 7 calendar days",
@@ -10735,7 +10759,7 @@
             ],
             [
               1796308200,
-              48.5
+              48.490002
             ]
           ],
           "label": "Past 30 calendar days",
@@ -10743,9 +10767,9 @@
         }
       },
       "returns": {
-        "day": -3.903,
-        "week": 1.1681,
-        "month": -10.6978
+        "day": -3.923,
+        "week": 1.1473,
+        "month": -10.7163
       },
       "historySessions": 252,
       "status": "ok"
@@ -11084,6 +11108,10 @@
             ],
             [
               1796331300,
+              137.509995
+            ],
+            [
+              1796331600,
               137.509995
             ]
           ],
@@ -11549,7 +11577,11 @@
             ],
             [
               1796331300,
-              49.935001
+              49.93
+            ],
+            [
+              1796331600,
+              49.93
             ]
           ],
           "label": "Latest trading session",
@@ -11684,7 +11716,7 @@
       "symbol": "NLR",
       "name": "VanEck Uranium and Nuclear ETF",
       "sector": "energy",
-      "price": 85.98,
+      "price": 85.94,
       "assetType": "ETF",
       "category": "Energy + Commodities",
       "currency": "USD",
@@ -11699,7 +11731,7 @@
         81.989998,
         84.239998,
         84.959999,
-        85.980003
+        85.940002
       ],
       "charts": {
         "day": {
@@ -12014,7 +12046,11 @@
             ],
             [
               1796331300,
-              85.904999
+              85.980003
+            ],
+            [
+              1796331600,
+              85.940002
             ]
           ],
           "label": "Latest trading session",
@@ -12040,7 +12076,7 @@
             ],
             [
               1796308200,
-              85.980003
+              85.940002
             ]
           ],
           "label": "Past 7 calendar days",
@@ -12130,7 +12166,7 @@
             ],
             [
               1796308200,
-              85.980003
+              85.940002
             ]
           ],
           "label": "Past 30 calendar days",
@@ -12138,9 +12174,9 @@
         }
       },
       "returns": {
-        "day": 1.201,
-        "week": 10.6849,
-        "month": -4.5091
+        "day": 1.153,
+        "week": 10.6334,
+        "month": -4.5535
       },
       "historySessions": 252,
       "status": "ok"
@@ -12149,7 +12185,7 @@
       "symbol": "CORN",
       "name": "Teucrium Corn Fund",
       "sector": "materials",
-      "price": 17.56,
+      "price": 17.55,
       "assetType": "ETF",
       "category": "Agriculture + Materials",
       "currency": "USD",
@@ -12164,7 +12200,7 @@
         17.26,
         17.41,
         17.6,
-        17.559999
+        17.549999
       ],
       "charts": {
         "day": {
@@ -12370,8 +12406,12 @@
               17.559999
             ],
             [
-              1796331600,
+              1796331300,
               17.559999
+            ],
+            [
+              1796331600,
+              17.549999
             ]
           ],
           "label": "Latest trading session",
@@ -12397,7 +12437,7 @@
             ],
             [
               1796308200,
-              17.559999
+              17.549999
             ]
           ],
           "label": "Past 7 calendar days",
@@ -12487,7 +12527,7 @@
             ],
             [
               1796308200,
-              17.559999
+              17.549999
             ]
           ],
           "label": "Past 30 calendar days",
@@ -12495,9 +12535,9 @@
         }
       },
       "returns": {
-        "day": -0.227,
-        "week": 1.9745,
-        "month": 2.1524
+        "day": -0.284,
+        "week": 1.9164,
+        "month": 2.0942
       },
       "historySessions": 252,
       "status": "ok"
@@ -12506,7 +12546,7 @@
       "symbol": "CANE",
       "name": "Teucrium Sugar Fund",
       "sector": "materials",
-      "price": 10.965,
+      "price": 10.96,
       "assetType": "ETF",
       "category": "Agriculture + Materials",
       "currency": "USD",
@@ -12521,7 +12561,7 @@
         11.28,
         11.03,
         10.95,
-        10.965
+        10.96
       ],
       "charts": {
         "day": {
@@ -12780,11 +12820,15 @@
             ],
             [
               1796330700,
-              10.965
+              10.97
             ],
             [
               1796331300,
-              10.965
+              10.9601
+            ],
+            [
+              1796331600,
+              10.96
             ]
           ],
           "label": "Latest trading session",
@@ -12810,7 +12854,7 @@
             ],
             [
               1796308200,
-              10.965
+              10.96
             ]
           ],
           "label": "Past 7 calendar days",
@@ -12900,7 +12944,7 @@
             ],
             [
               1796308200,
-              10.965
+              10.96
             ]
           ],
           "label": "Past 30 calendar days",
@@ -12908,9 +12952,9 @@
         }
       },
       "returns": {
-        "day": 0.137,
-        "week": -0.9485,
-        "month": -0.859
+        "day": 0.091,
+        "week": -0.9937,
+        "month": -0.9042
       },
       "historySessions": 252,
       "status": "ok"
@@ -12919,7 +12963,7 @@
       "symbol": "EMN",
       "name": "Eastman Chemical",
       "sector": "materials",
-      "price": 61.45,
+      "price": 61.43,
       "assetType": "Stock",
       "category": "Agriculture + Materials",
       "currency": "USD",
@@ -12934,7 +12978,7 @@
         61.93,
         60.950001,
         60.43,
-        61.450001
+        61.43
       ],
       "charts": {
         "day": {
@@ -13249,7 +13293,11 @@
             ],
             [
               1796331300,
-              61.450001
+              61.459999
+            ],
+            [
+              1796331600,
+              61.43
             ]
           ],
           "label": "Latest trading session",
@@ -13275,7 +13323,7 @@
             ],
             [
               1796308200,
-              61.450001
+              61.43
             ]
           ],
           "label": "Past 7 calendar days",
@@ -13365,7 +13413,7 @@
             ],
             [
               1796308200,
-              61.450001
+              61.43
             ]
           ],
           "label": "Past 30 calendar days",
@@ -13373,9 +13421,9 @@
         }
       },
       "returns": {
-        "day": 1.688,
-        "week": -0.3082,
-        "month": -5.9535
+        "day": 1.655,
+        "week": -0.3407,
+        "month": -5.9841
       },
       "historySessions": 252,
       "status": "ok"
@@ -13384,7 +13432,7 @@
       "symbol": "LYB",
       "name": "LyondellBasell Industries",
       "sector": "materials",
-      "price": 55.09,
+      "price": 55.11,
       "assetType": "Stock",
       "category": "Agriculture + Materials",
       "currency": "USD",
@@ -13399,7 +13447,7 @@
         57.380001,
         56.970001,
         55.700001,
-        55.09
+        55.110001
       ],
       "charts": {
         "day": {
@@ -13715,6 +13763,10 @@
             [
               1796331300,
               55.09
+            ],
+            [
+              1796331600,
+              55.110001
             ]
           ],
           "label": "Latest trading session",
@@ -13740,7 +13792,7 @@
             ],
             [
               1796308200,
-              55.09
+              55.110001
             ]
           ],
           "label": "Past 7 calendar days",
@@ -13830,7 +13882,7 @@
             ],
             [
               1796308200,
-              55.09
+              55.110001
             ]
           ],
           "label": "Past 30 calendar days",
@@ -13838,9 +13890,9 @@
         }
       },
       "returns": {
-        "day": -1.095,
-        "week": -3.283,
-        "month": -16.644
+        "day": -1.059,
+        "week": -3.2479,
+        "month": -16.6137
       },
       "historySessions": 252,
       "status": "ok"
@@ -14180,6 +14232,10 @@
             [
               1796331300,
               17.17
+            ],
+            [
+              1796331600,
+              17.17
             ]
           ],
           "label": "Latest trading session",
@@ -14314,7 +14370,7 @@
       "symbol": "NTR",
       "name": "Nutrien",
       "sector": "materials",
-      "price": 69.265,
+      "price": 69.26,
       "assetType": "Stock",
       "category": "Agriculture + Materials",
       "currency": "USD",
@@ -14329,7 +14385,7 @@
         67.339996,
         68.050003,
         69.809998,
-        69.264999
+        69.260002
       ],
       "charts": {
         "day": {
@@ -14645,6 +14701,10 @@
             [
               1796331300,
               69.264999
+            ],
+            [
+              1796331600,
+              69.260002
             ]
           ],
           "label": "Latest trading session",
@@ -14670,7 +14730,7 @@
             ],
             [
               1796308200,
-              69.264999
+              69.260002
             ]
           ],
           "label": "Past 7 calendar days",
@@ -14760,7 +14820,7 @@
             ],
             [
               1796308200,
-              69.264999
+              69.260002
             ]
           ],
           "label": "Past 30 calendar days",
@@ -14768,9 +14828,9 @@
         }
       },
       "returns": {
-        "day": -0.781,
-        "week": 3.6281,
-        "month": -0.0793
+        "day": -0.788,
+        "week": 3.6206,
+        "month": -0.0866
       },
       "historySessions": 252,
       "status": "ok"
@@ -15109,6 +15169,10 @@
             ],
             [
               1796331300,
+              21.879999
+            ],
+            [
+              1796331600,
               21.879999
             ]
           ],
@@ -15701,7 +15765,7 @@
       "symbol": "BHE",
       "name": "Benchmark Electronics",
       "sector": "industrials",
-      "price": 61.84,
+      "price": 61.87,
       "assetType": "Stock",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -15716,7 +15780,7 @@
         60.09,
         62.349998,
         60.700001,
-        61.84
+        61.869999
       ],
       "charts": {
         "day": {
@@ -15995,7 +16059,11 @@
             ],
             [
               1796331300,
-              61.84
+              61.860001
+            ],
+            [
+              1796331600,
+              61.869999
             ]
           ],
           "label": "Latest trading session",
@@ -16021,7 +16089,7 @@
             ],
             [
               1796308200,
-              61.84
+              61.869999
             ]
           ],
           "label": "Past 7 calendar days",
@@ -16111,7 +16179,7 @@
             ],
             [
               1796308200,
-              61.84
+              61.869999
             ]
           ],
           "label": "Past 30 calendar days",
@@ -16119,9 +16187,9 @@
         }
       },
       "returns": {
-        "day": 1.878,
-        "week": 9.1808,
-        "month": -12.8155
+        "day": 1.928,
+        "week": 9.2338,
+        "month": -12.7732
       },
       "historySessions": 252,
       "status": "ok"
@@ -16130,7 +16198,7 @@
       "symbol": "CECO",
       "name": "CECO Environmental",
       "sector": "industrials",
-      "price": 57.31,
+      "price": 55.26,
       "assetType": "Stock",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -16145,7 +16213,7 @@
         50.93,
         54.669998,
         54.650002,
-        57.310001
+        55.259998
       ],
       "charts": {
         "day": {
@@ -16460,11 +16528,11 @@
             ],
             [
               1796331300,
-              56.965
+              56.970001
             ],
             [
               1796331600,
-              57.310001
+              55.259998
             ]
           ],
           "label": "Latest trading session",
@@ -16490,7 +16558,7 @@
             ],
             [
               1796308200,
-              57.310001
+              55.259998
             ]
           ],
           "label": "Past 7 calendar days",
@@ -16580,7 +16648,7 @@
             ],
             [
               1796308200,
-              57.310001
+              55.259998
             ]
           ],
           "label": "Past 30 calendar days",
@@ -16588,9 +16656,9 @@
         }
       },
       "returns": {
-        "day": 4.867,
-        "week": 22.2483,
-        "month": 14.1406
+        "day": 1.116,
+        "week": 17.8754,
+        "month": 10.0578
       },
       "historySessions": 251,
       "status": "ok"
@@ -16599,7 +16667,7 @@
       "symbol": "PAVE",
       "name": "Global X U.S. Infrastructure Development ETF",
       "sector": "industrials",
-      "price": 54.53,
+      "price": 54.54,
       "assetType": "ETF",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -16614,7 +16682,7 @@
         52.52,
         53.810001,
         53.849998,
-        54.529999
+        54.540001
       ],
       "charts": {
         "day": {
@@ -16929,7 +16997,11 @@
             ],
             [
               1796331300,
-              54.564999
+              54.544998
+            ],
+            [
+              1796331600,
+              54.540001
             ]
           ],
           "label": "Latest trading session",
@@ -16955,7 +17027,7 @@
             ],
             [
               1796308200,
-              54.529999
+              54.540001
             ]
           ],
           "label": "Past 7 calendar days",
@@ -17045,7 +17117,7 @@
             ],
             [
               1796308200,
-              54.529999
+              54.540001
             ]
           ],
           "label": "Past 30 calendar days",
@@ -17053,9 +17125,9 @@
         }
       },
       "returns": {
-        "day": 1.263,
-        "week": 6.1308,
-        "month": -0.5471
+        "day": 1.281,
+        "week": 6.1503,
+        "month": -0.5289
       },
       "historySessions": 252,
       "status": "ok"
@@ -17064,7 +17136,7 @@
       "symbol": "IYT",
       "name": "iShares U.S. Transportation ETF",
       "sector": "industrials",
-      "price": 84.39,
+      "price": 84.41,
       "assetType": "ETF",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -17079,7 +17151,7 @@
         82.489998,
         83.629997,
         84.089996,
-        84.389999
+        84.410004
       ],
       "charts": {
         "day": {
@@ -17394,7 +17466,11 @@
             ],
             [
               1796331300,
-              84.415001
+              84.389999
+            ],
+            [
+              1796331600,
+              84.410004
             ]
           ],
           "label": "Latest trading session",
@@ -17420,7 +17496,7 @@
             ],
             [
               1796308200,
-              84.389999
+              84.410004
             ]
           ],
           "label": "Past 7 calendar days",
@@ -17510,7 +17586,7 @@
             ],
             [
               1796308200,
-              84.389999
+              84.410004
             ]
           ],
           "label": "Past 30 calendar days",
@@ -17518,9 +17594,9 @@
         }
       },
       "returns": {
-        "day": 0.357,
-        "week": 3.2041,
-        "month": 2.0682
+        "day": 0.381,
+        "week": 3.2286,
+        "month": 2.0924
       },
       "historySessions": 252,
       "status": "ok"
@@ -19266,7 +19342,7 @@
             ],
             [
               1796331300,
-              138.729996
+              138.690002
             ],
             [
               1796331600,
@@ -19405,7 +19481,7 @@
       "symbol": "SGI",
       "name": "Somnigroup International",
       "sector": "industrials",
-      "price": 65.21,
+      "price": 65.2,
       "assetType": "Stock",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -19420,7 +19496,7 @@
         63.279999,
         62.610001,
         63.139999,
-        65.209999
+        65.199997
       ],
       "charts": {
         "day": {
@@ -19735,7 +19811,11 @@
             ],
             [
               1796331300,
-              65.209999
+              65.199997
+            ],
+            [
+              1796331600,
+              65.199997
             ]
           ],
           "label": "Latest trading session",
@@ -19761,7 +19841,7 @@
             ],
             [
               1796308200,
-              65.209999
+              65.199997
             ]
           ],
           "label": "Past 7 calendar days",
@@ -19851,7 +19931,7 @@
             ],
             [
               1796308200,
-              65.209999
+              65.199997
             ]
           ],
           "label": "Past 30 calendar days",
@@ -19859,9 +19939,9 @@
         }
       },
       "returns": {
-        "day": 3.278,
-        "week": 2.596,
-        "month": -0.2142
+        "day": 3.263,
+        "week": 2.5802,
+        "month": -0.2295
       },
       "historySessions": 252,
       "status": "ok"
@@ -19870,7 +19950,7 @@
       "symbol": "IYZ",
       "name": "iShares U.S. Telecommunications ETF",
       "sector": "industrials",
-      "price": 40.8,
+      "price": 40.79,
       "assetType": "ETF",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -19885,7 +19965,7 @@
         38.810001,
         39.810001,
         40.080002,
-        40.799999
+        40.790001
       ],
       "charts": {
         "day": {
@@ -20200,7 +20280,11 @@
             ],
             [
               1796331300,
-              40.794998
+              40.799999
+            ],
+            [
+              1796331600,
+              40.790001
             ]
           ],
           "label": "Latest trading session",
@@ -20226,7 +20310,7 @@
             ],
             [
               1796308200,
-              40.799999
+              40.790001
             ]
           ],
           "label": "Past 7 calendar days",
@@ -20316,7 +20400,7 @@
             ],
             [
               1796308200,
-              40.799999
+              40.790001
             ]
           ],
           "label": "Past 30 calendar days",
@@ -20324,9 +20408,9 @@
         }
       },
       "returns": {
-        "day": 1.796,
-        "week": 9.9138,
-        "month": 7.0866
+        "day": 1.771,
+        "week": 9.8869,
+        "month": 7.0604
       },
       "historySessions": 252,
       "status": "ok"
@@ -20577,7 +20661,7 @@
             ],
             [
               1796331300,
-              78.370003
+              78.349998
             ],
             [
               1796331600,
@@ -20716,7 +20800,7 @@
       "symbol": "XLU",
       "name": "Utilities Select Sector SPDR Fund",
       "sector": "industrials",
-      "price": 44.64,
+      "price": 44.65,
       "assetType": "ETF",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
@@ -20731,7 +20815,7 @@
         43.560001,
         43.889999,
         44.5,
-        44.639999
+        44.650002
       ],
       "charts": {
         "day": {
@@ -20942,7 +21026,7 @@
             ],
             [
               1796323500,
-              44.654999
+              44.66
             ],
             [
               1796323800,
@@ -21047,6 +21131,10 @@
             [
               1796331300,
               44.639999
+            ],
+            [
+              1796331600,
+              44.650002
             ]
           ],
           "label": "Latest trading session",
@@ -21072,7 +21160,7 @@
             ],
             [
               1796308200,
-              44.639999
+              44.650002
             ]
           ],
           "label": "Past 7 calendar days",
@@ -21162,7 +21250,7 @@
             ],
             [
               1796308200,
-              44.639999
+              44.650002
             ]
           ],
           "label": "Past 30 calendar days",
@@ -21170,9 +21258,9 @@
         }
       },
       "returns": {
-        "day": 0.315,
-        "week": 2.3618,
-        "month": 2.8098
+        "day": 0.337,
+        "week": 2.3848,
+        "month": 2.8328
       },
       "historySessions": 252,
       "status": "ok"
@@ -21491,7 +21579,7 @@
             ],
             [
               1796331300,
-              8.71
+              8.7
             ],
             [
               1796331600,
@@ -22099,7 +22187,7 @@
       "symbol": "SCHD",
       "name": "Schwab U.S. Dividend Equity ETF",
       "sector": "core-funds",
-      "price": 35.58,
+      "price": 35.59,
       "assetType": "ETF",
       "category": "Core Funds",
       "currency": "USD",
@@ -22114,7 +22202,7 @@
         35.439999,
         35.330002,
         35.599998,
-        35.580002
+        35.59
       ],
       "charts": {
         "day": {
@@ -22430,6 +22518,10 @@
             [
               1796331300,
               35.580002
+            ],
+            [
+              1796331600,
+              35.59
             ]
           ],
           "label": "Latest trading session",
@@ -22455,7 +22547,7 @@
             ],
             [
               1796308200,
-              35.580002
+              35.59
             ]
           ],
           "label": "Past 7 calendar days",
@@ -22545,7 +22637,7 @@
             ],
             [
               1796308200,
-              35.580002
+              35.59
             ]
           ],
           "label": "Past 30 calendar days",
@@ -22553,9 +22645,9 @@
         }
       },
       "returns": {
-        "day": -0.056,
-        "week": 0.8218,
-        "month": 0.0844
+        "day": -0.028,
+        "week": 0.8501,
+        "month": 0.1125
       },
       "historySessions": 252,
       "status": "ok"
@@ -22894,7 +22986,7 @@
             ],
             [
               1796331300,
-              679.405029
+              679.380005
             ],
             [
               1796331600,
@@ -23147,7 +23239,7 @@
             ],
             [
               1796315100,
-              672.76001
+              672.780029
             ],
             [
               1796315400,
@@ -23832,7 +23924,11 @@
             ],
             [
               1796331300,
-              225.509995
+              225.482498
+            ],
+            [
+              1796331600,
+              225.449997
             ]
           ],
           "label": "Latest trading session",
@@ -23967,7 +24063,7 @@
       "symbol": "VTI",
       "name": "Vanguard Total Stock Market ETF",
       "sector": "core-funds",
-      "price": 364.9,
+      "price": 364.87,
       "assetType": "ETF",
       "category": "Core Funds",
       "currency": "USD",
@@ -23982,7 +24078,7 @@
         361.079987,
         364.420013,
         364.51001,
-        364.899994
+        364.869995
       ],
       "charts": {
         "day": {
@@ -24061,7 +24157,7 @@
             ],
             [
               1796313600,
-              364.630005
+              364.649994
             ],
             [
               1796313900,
@@ -24297,7 +24393,11 @@
             ],
             [
               1796331300,
-              364.899994
+              364.829987
+            ],
+            [
+              1796331600,
+              364.869995
             ]
           ],
           "label": "Latest trading session",
@@ -24323,7 +24423,7 @@
             ],
             [
               1796308200,
-              364.899994
+              364.869995
             ]
           ],
           "label": "Past 7 calendar days",
@@ -24413,7 +24513,7 @@
             ],
             [
               1796308200,
-              364.899994
+              364.869995
             ]
           ],
           "label": "Past 30 calendar days",
@@ -24421,9 +24521,9 @@
         }
       },
       "returns": {
-        "day": 0.107,
-        "week": 3.3126,
-        "month": -1.6998
+        "day": 0.099,
+        "week": 3.3041,
+        "month": -1.7079
       },
       "historySessions": 252,
       "status": "ok"
@@ -25032,6 +25132,10 @@
             [
               1796329800,
               21.23
+            ],
+            [
+              1796331300,
+              21.165001
             ]
           ],
           "label": "Latest trading session",
@@ -25166,7 +25270,7 @@
       "symbol": "ZCSH",
       "name": "The Zcash ETF",
       "sector": "core-funds",
-      "price": 24.665,
+      "price": 24.58,
       "assetType": "ETF",
       "category": "Core Funds",
       "currency": "USD",
@@ -25181,7 +25285,7 @@
         20.700001,
         22.67,
         21.1,
-        24.665001
+        24.58
       ],
       "charts": {
         "day": {
@@ -25352,7 +25456,7 @@
             ],
             [
               1796320500,
-              23.370001
+              23.360001
             ],
             [
               1796320800,
@@ -25496,7 +25600,11 @@
             ],
             [
               1796331300,
-              24.665001
+              24.639999
+            ],
+            [
+              1796331600,
+              24.58
             ]
           ],
           "label": "Latest trading session",
@@ -25522,7 +25630,7 @@
             ],
             [
               1796308200,
-              24.665001
+              24.58
             ]
           ],
           "label": "Past 7 calendar days",
@@ -25612,7 +25720,7 @@
             ],
             [
               1796308200,
-              24.665001
+              24.58
             ]
           ],
           "label": "Past 30 calendar days",
@@ -25620,9 +25728,9 @@
         }
       },
       "returns": {
-        "day": 16.924,
-        "week": 21.6823,
-        "month": -24.201
+        "day": 16.493,
+        "week": 21.2629,
+        "month": -24.4622
       },
       "historySessions": 252,
       "status": "ok"
@@ -25731,7 +25839,7 @@
             ],
             [
               1796313900,
-              121.43
+              121.457001
             ],
             [
               1796314200,
@@ -26159,7 +26267,7 @@
               ],
               [
                 1796313900,
-                121.43
+                121.457001
               ],
               [
                 1796314200,
@@ -26586,7 +26694,7 @@
               ],
               [
                 1796313900,
-                121.43
+                121.457001
               ],
               [
                 1796314200,
