@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:57:15.561559Z",
+  "generatedAt": "2026-12-05T02:31:30.362244Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -970,7 +970,7 @@
         "week": -5.9225,
         "month": -15.8551
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -1451,7 +1451,7 @@
       "category": "AI + Compute",
       "currency": "USD",
       "dayHigh": 15.55,
-      "dayLow": 14.055,
+      "dayLow": 14.05,
       "yearHigh": 70.707,
       "yearLow": 11.343,
       "weekSeries": [
@@ -1908,7 +1908,7 @@
         "week": 6.3924,
         "month": -33.3026
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -2377,7 +2377,7 @@
         "week": 8.0902,
         "month": -4.9374
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -2846,7 +2846,7 @@
         "week": 8.5844,
         "month": -0.9913
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -3315,7 +3315,7 @@
         "week": 8.0552,
         "month": -2.5291
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -3784,7 +3784,7 @@
         "week": 3.7064,
         "month": -6.7325
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -4253,7 +4253,7 @@
         "week": 6.5652,
         "month": -2.5024
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -4264,9 +4264,9 @@
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
-      "dayHigh": 126.94,
+      "dayHigh": 126.69,
       "dayLow": 111.52,
-      "yearHigh": 126.94,
+      "yearHigh": 126.69,
       "yearLow": 73.85,
       "weekSeries": [
         82.790001,
@@ -4807,7 +4807,7 @@
             ],
             [
               1796401800,
-              449.570007
+              449.670013
             ],
             [
               1796402100,
@@ -5147,11 +5147,11 @@
         }
       },
       "returns": {
-        "day": -8.0223,
+        "day": -8.022,
         "week": 6.2656,
         "month": -7.7008
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -5163,7 +5163,7 @@
       "category": "Platforms + Fintech",
       "currency": "USD",
       "dayHigh": 73.231,
-      "dayLow": 68.99,
+      "dayLow": 68.95,
       "yearHigh": 139.75,
       "yearLow": 61.26,
       "weekSeries": [
@@ -5620,7 +5620,7 @@
         "week": 1.6784,
         "month": -20.993
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -6089,7 +6089,7 @@
         "week": -13.2812,
         "month": -43.9394
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -6558,7 +6558,7 @@
         "week": -4.4333,
         "month": -3.7271
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7027,7 +7027,7 @@
         "week": 29.3878,
         "month": 44.0506
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7496,7 +7496,7 @@
         "week": 14.1058,
         "month": 14.4926
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7965,7 +7965,7 @@
         "week": -2.9358,
         "month": 42.5906
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -8434,7 +8434,7 @@
         "week": -21.0978,
         "month": -54.8197
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -8903,7 +8903,7 @@
         "week": -4.8718,
         "month": -23.4262
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -9368,7 +9368,7 @@
         "week": 0.5879,
         "month": -4.6971
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -9837,7 +9837,7 @@
         "week": 0.0922,
         "month": -4.7953
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -10306,7 +10306,7 @@
         "week": 0.72,
         "month": -4.8317
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -10775,7 +10775,7 @@
         "week": 3.2097,
         "month": -1.6875
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -11244,7 +11244,7 @@
         "week": 0.3874,
         "month": 0.2848
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -11713,7 +11713,7 @@
         "week": 1.5628,
         "month": -2.1892
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12182,7 +12182,7 @@
         "week": 2.3697,
         "month": -6.5254
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12194,7 +12194,7 @@
       "category": "Agriculture + Materials",
       "currency": "USD",
       "dayHigh": 17.56,
-      "dayLow": 17.375,
+      "dayLow": 17.37,
       "yearHigh": 20.43,
       "yearLow": 16.37,
       "weekSeries": [
@@ -12531,7 +12531,7 @@
         "week": -0.5724,
         "month": -0.1724
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12744,7 +12744,7 @@
             ],
             [
               1796413800,
-              10.925
+              10.92
             ],
             [
               1796414100,
@@ -12912,7 +12912,7 @@
         "week": -3.7004,
         "month": -1.5315
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -13381,7 +13381,7 @@
         "week": -2.2219,
         "month": -9.5252
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -13850,7 +13850,7 @@
         "week": -4.1371,
         "month": -12.0394
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -14319,7 +14319,7 @@
         "week": -1.7401,
         "month": -6.3053
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -14788,7 +14788,7 @@
         "week": 1.0751,
         "month": -4.7731
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -15257,7 +15257,7 @@
         "week": 1.7586,
         "month": -0.9713
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -15726,7 +15726,7 @@
         "week": -2.6294,
         "month": 13.5533
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -16119,7 +16119,7 @@
         "week": 3.1169,
         "month": -8.244
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17057,7 +17057,7 @@
         "week": 3.5755,
         "month": 0.4823
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17518,7 +17518,7 @@
         "week": 1.635,
         "month": -1.2938
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17987,7 +17987,7 @@
         "week": 4.5363,
         "month": -0.9985
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17999,7 +17999,7 @@
       "category": "Industrials + Cyclicals",
       "currency": "USD",
       "dayHigh": 29.99,
-      "dayLow": 27.18,
+      "dayLow": 27.17,
       "yearHigh": 133.86,
       "yearLow": 22.5,
       "weekSeries": [
@@ -18456,7 +18456,7 @@
         "week": 4.0596,
         "month": -21.5609
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -18925,7 +18925,7 @@
         "week": 9.9253,
         "month": 6.7978
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -19863,7 +19863,7 @@
         "week": 0.185,
         "month": -6.9331
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -20332,7 +20332,7 @@
         "week": 5.7561,
         "month": 5.1509
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -20354,7 +20354,7 @@
         77.559998,
         78.220001,
         78.370003,
-        78.723602
+        78.720001
       ],
       "charts": {
         "day": {
@@ -20591,7 +20591,7 @@
             ],
             [
               1796394600,
-              78.723602
+              78.720001
             ]
           ],
           "label": "Past 7 calendar days",
@@ -20681,7 +20681,7 @@
             ],
             [
               1796394600,
-              78.723602
+              78.720001
             ]
           ],
           "label": "Past 30 calendar days",
@@ -20693,7 +20693,7 @@
         "week": 0.9541,
         "month": 1.5925
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -21162,7 +21162,7 @@
         "week": 1.555,
         "month": 1.8344
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -21455,7 +21455,7 @@
             ],
             [
               1796417100,
-              8.19
+              8.22
             ],
             [
               1796417400,
@@ -21595,7 +21595,7 @@
         "week": -14.3158,
         "month": -58.9718
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -22064,7 +22064,7 @@
         "week": -1.8174,
         "month": 26.4881
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -22533,7 +22533,7 @@
         "week": 0.1121,
         "month": -1.3808
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23002,7 +23002,7 @@
         "week": -0.0627,
         "month": -5.0243
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23119,7 +23119,7 @@
             ],
             [
               1796401200,
-              657.809998
+              657.820007
             ],
             [
               1796401500,
@@ -23471,7 +23471,7 @@
         "week": 0.5254,
         "month": -5.4252
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23940,7 +23940,7 @@
         "week": 0.7373,
         "month": -2.3941
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -24265,7 +24265,7 @@
             ],
             [
               1796416800,
-              359.76001
+              359.790009
             ],
             [
               1796417100,
@@ -24409,7 +24409,7 @@
         "week": 0.1391,
         "month": -4.5156
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -24878,7 +24878,7 @@
         "week": 0.5484,
         "month": -5.405
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -25580,7 +25580,7 @@
         "week": 30.5093,
         "month": -24.614
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     }
   ],
@@ -25593,9 +25593,9 @@
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
-      "dayHigh": 126.94,
+      "dayHigh": 126.69,
       "dayLow": 111.52,
-      "yearHigh": 126.94,
+      "yearHigh": 126.69,
       "yearLow": 73.85,
       "weekSeries": [
         82.790001,
@@ -26025,9 +26025,9 @@
         "assetType": "Stock",
         "category": "AI + Compute",
         "currency": "USD",
-        "dayHigh": 126.94,
+        "dayHigh": 126.69,
         "dayLow": 111.52,
-        "yearHigh": 126.94,
+        "yearHigh": 126.69,
         "yearLow": 73.85,
         "weekSeries": [
           82.790001,
@@ -26456,9 +26456,9 @@
         "assetType": "Stock",
         "category": "AI + Compute",
         "currency": "USD",
-        "dayHigh": 126.94,
+        "dayHigh": 126.69,
         "dayLow": 111.52,
-        "yearHigh": 126.94,
+        "yearHigh": 126.69,
         "yearLow": 73.85,
         "weekSeries": [
           82.790001,
