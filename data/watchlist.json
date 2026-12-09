@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:38:48.405145Z",
+  "generatedAt": "2026-12-09T04:52:49.877921Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -970,7 +970,7 @@
         "week": -14.5141,
         "month": -12.1349
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -1908,7 +1908,7 @@
         "week": -15.3992,
         "month": -38.3087
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -2377,7 +2377,7 @@
         "week": -4.4771,
         "month": 3.9589
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -2846,7 +2846,7 @@
         "week": -12.0713,
         "month": -3.2974
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -3315,7 +3315,7 @@
         "week": -11.4762,
         "month": 13.1701
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -3784,7 +3784,7 @@
         "week": -6.4857,
         "month": -2.5408
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -4253,7 +4253,7 @@
         "week": -13.4524,
         "month": 11.4536
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -5159,7 +5159,7 @@
         "week": -9.6485,
         "month": -6.6987
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -5628,7 +5628,7 @@
         "week": -6.0274,
         "month": -14.2504
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -6097,7 +6097,7 @@
         "week": -9.7046,
         "month": -23.5714
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -6566,7 +6566,7 @@
         "week": 0.7166,
         "month": 2.9293
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7035,7 +7035,7 @@
         "week": 13.0827,
         "month": 39.907
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7504,7 +7504,7 @@
         "week": 11.0848,
         "month": 23.616
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7973,7 +7973,7 @@
         "week": 1.2996,
         "month": 10.7765
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -7987,7 +7987,7 @@
       "dayHigh": 66.06,
       "dayLow": 60.96,
       "yearHigh": 198.4,
-      "yearLow": 60.96,
+      "yearLow": 60.95,
       "weekSeries": [
         79.550003,
         85.389999,
@@ -8442,7 +8442,7 @@
         "week": -24.5813,
         "month": -50.0504
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -8911,7 +8911,7 @@
         "week": -14.2169,
         "month": -19.2286
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -9380,7 +9380,7 @@
         "week": -4.4444,
         "month": -7.5736
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -9845,7 +9845,7 @@
         "week": -2.9765,
         "month": -6.3552
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -10314,7 +10314,7 @@
         "week": -2.5779,
         "month": -3.4764
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -10783,7 +10783,7 @@
         "week": -4.2431,
         "month": -3.7493
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -11252,7 +11252,7 @@
         "week": -2.3214,
         "month": 0.3522
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -11721,7 +11721,7 @@
         "week": -0.1393,
         "month": -0.1393
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12190,7 +12190,7 @@
         "week": -3.4663,
         "month": -8.0507
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12563,7 +12563,7 @@
         "week": -1.436,
         "month": -0.1745
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -12896,7 +12896,7 @@
         "week": -3.5358,
         "month": -3.4483
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -13365,7 +13365,7 @@
         "week": -2.3134,
         "month": -7.5609
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -13834,7 +13834,7 @@
         "week": -6.8984,
         "month": -12.6482
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -14303,7 +14303,7 @@
         "week": -6.1357,
         "month": -8.0878
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -14772,7 +14772,7 @@
         "week": -2.5716,
         "month": -7.2468
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -15241,7 +15241,7 @@
         "week": -6.1452,
         "month": -9.839
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -15710,7 +15710,7 @@
         "week": -13.6708,
         "month": -9.5031
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -16135,7 +16135,7 @@
         "week": -6.6079,
         "month": -3.5927
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17073,7 +17073,7 @@
         "week": -2.2672,
         "month": 2.8354
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -17538,7 +17538,7 @@
         "week": -3.0731,
         "month": 0.1235
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -18007,7 +18007,7 @@
         "week": -2.835,
         "month": 1.5693
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -18476,7 +18476,7 @@
         "week": -8.0203,
         "month": -15.9295
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -18945,7 +18945,7 @@
         "week": -1.8044,
         "month": 7.6691
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -18967,7 +18967,7 @@
         138.740005,
         132.009995,
         128.199997,
-        135.125
+        135.130005
       ],
       "charts": {
         "day": {
@@ -19312,7 +19312,7 @@
             ],
             [
               1796740200,
-              135.125
+              135.130005
             ]
           ],
           "label": "Past 7 calendar days",
@@ -19402,7 +19402,7 @@
             ],
             [
               1796740200,
-              135.125
+              135.130005
             ]
           ],
           "label": "Past 30 calendar days",
@@ -19883,7 +19883,7 @@
         "week": 1.4215,
         "month": -1.0441
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -20352,7 +20352,7 @@
         "week": 4.22,
         "month": 11.9536
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -20737,7 +20737,7 @@
         "week": 0.2063,
         "month": 3.6128
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -21206,7 +21206,7 @@
         "week": -0.3873,
         "month": 1.368
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -21635,7 +21635,7 @@
         "week": -26.4798,
         "month": -62.1997
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -22104,7 +22104,7 @@
         "week": -5.4843,
         "month": 24.6793
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -22573,7 +22573,7 @@
         "week": 0.6793,
         "month": 1.1373
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23042,7 +23042,7 @@
         "week": -1.9799,
         "month": -1.4956
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23511,7 +23511,7 @@
         "week": -3.0268,
         "month": -0.9709
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -23980,7 +23980,7 @@
         "week": -0.134,
         "month": 0.2377
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -24449,7 +24449,7 @@
         "week": -1.8276,
         "month": -1.1522
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -24918,7 +24918,7 @@
         "week": -3.0161,
         "month": -0.9955
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     },
     {
@@ -25616,7 +25616,7 @@
         "week": -11.3807,
         "month": -43.5516
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     }
   ],
@@ -26087,7 +26087,7 @@
         "week": 13.0827,
         "month": 39.907
       },
-      "historySessions": 252,
+      "historySessions": 251,
       "status": "ok"
     }
   ],
@@ -26559,7 +26559,7 @@
           "week": 13.0827,
           "month": 39.907
         },
-        "historySessions": 252,
+        "historySessions": 251,
         "status": "ok"
       }
     ],
@@ -27030,7 +27030,7 @@
           "week": 13.0827,
           "month": 39.907
         },
-        "historySessions": 252,
+        "historySessions": 251,
         "status": "ok"
       }
     ],

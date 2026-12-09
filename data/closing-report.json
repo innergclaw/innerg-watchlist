@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-12-08",
-  "generatedAt": "2026-12-09T00:38:53.754634Z",
+  "generatedAt": "2026-12-09T04:53:04.140909Z",
   "universe": "Public INNERG watchlist, excluding crypto",
   "method": "Regular-session daily percentage change",
   "gainers": [
@@ -16,9 +16,9 @@
       "symbol": "SPCX",
       "name": "SpaceX (Space Exploration Technologies)",
       "sector": "industrials",
-      "price": 135.125,
+      "price": 135.13,
       "currency": "USD",
-      "changePercent": 5.4017
+      "changePercent": 5.4056
     },
     {
       "symbol": "RKLB",
