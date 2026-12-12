@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:36:11.022528Z",
+  "generatedAt": "2026-12-12T11:54:59.153165Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -13960,7 +13960,7 @@
       "dayHigh": 14.745,
       "dayLow": 14.095,
       "yearHigh": 30.46,
-      "yearLow": 14.095,
+      "yearLow": 14.06,
       "weekSeries": [
         17.17,
         16.940001,
