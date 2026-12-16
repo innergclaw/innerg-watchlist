@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:14:30.347975Z",
+  "generatedAt": "2026-12-16T09:55:37.258526Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -44,7 +44,7 @@
       "category": "AI + Compute",
       "currency": "USD",
       "dayHigh": 124.51,
-      "dayLow": 117.37,
+      "dayLow": 117.38,
       "yearHigh": 199.87,
       "yearLow": 101.91,
       "weekSeries": [
@@ -1291,7 +1291,7 @@
             ],
             [
               1797368100,
-              38.494999
+              38.5
             ],
             [
               1797368400,
@@ -4192,9 +4192,9 @@
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
-      "dayHigh": 131.82,
+      "dayHigh": 131.84,
       "dayLow": 123.31,
-      "yearHigh": 131.82,
+      "yearHigh": 131.84,
       "yearLow": 73.85,
       "weekSeries": [
         126.0,
@@ -4402,7 +4402,7 @@
             ],
             [
               1797359400,
-              129.039993
+              129.059998
             ],
             [
               1797359700,
@@ -4442,7 +4442,7 @@
             ],
             [
               1797362400,
-              129.505005
+              129.509995
             ],
             [
               1797362700,
@@ -5885,7 +5885,7 @@
             ],
             [
               1797367800,
-              0.9109
+              0.9114
             ],
             [
               1797368100,
@@ -6138,7 +6138,7 @@
             ],
             [
               1797352200,
-              89.324997
+              89.339996
             ],
             [
               1797352500,
@@ -6631,7 +6631,7 @@
             ],
             [
               1797354600,
-              342.910004
+              342.832001
             ],
             [
               1797354900,
@@ -7733,7 +7733,7 @@
             ],
             [
               1797368100,
-              432.320007
+              432.350006
             ],
             [
               1797368400,
@@ -11096,7 +11096,7 @@
       "category": "Energy + Commodities",
       "currency": "USD",
       "dayHigh": 49.47,
-      "dayLow": 48.44,
+      "dayLow": 48.441,
       "yearHigh": 56.43,
       "yearLow": 46.65,
       "weekSeries": [
@@ -14985,7 +14985,7 @@
       "category": "Industrials + Cyclicals",
       "currency": "USD",
       "dayHigh": 93.915,
-      "dayLow": 89.27,
+      "dayLow": 89.28,
       "yearHigh": 123.63,
       "yearLow": 65.12,
       "weekSeries": [
@@ -22658,7 +22658,7 @@
       "category": "Core Funds",
       "currency": "USD",
       "dayHigh": 639.23,
-      "dayLow": 626.34,
+      "dayLow": 626.35,
       "yearHigh": 762.86,
       "yearLow": 555.6,
       "weekSeries": [
@@ -22871,7 +22871,7 @@
             ],
             [
               1797359700,
-              631.22998
+              631.210022
             ],
             [
               1797360000,
@@ -23119,7 +23119,7 @@
       "category": "Core Funds",
       "currency": "USD",
       "dayHigh": 216.19,
-      "dayLow": 212.41,
+      "dayLow": 212.4,
       "yearHigh": 231.99,
       "yearLow": 190.47,
       "weekSeries": [
@@ -25189,9 +25189,9 @@
       "assetType": "Stock",
       "category": "AI + Compute",
       "currency": "USD",
-      "dayHigh": 131.82,
+      "dayHigh": 131.84,
       "dayLow": 123.31,
-      "yearHigh": 131.82,
+      "yearHigh": 131.84,
       "yearLow": 73.85,
       "weekSeries": [
         126.0,
@@ -25399,7 +25399,7 @@
             ],
             [
               1797359400,
-              129.039993
+              129.059998
             ],
             [
               1797359700,
@@ -25439,7 +25439,7 @@
             ],
             [
               1797362400,
-              129.505005
+              129.509995
             ],
             [
               1797362700,
@@ -25641,9 +25641,9 @@
         "assetType": "Stock",
         "category": "AI + Compute",
         "currency": "USD",
-        "dayHigh": 131.82,
+        "dayHigh": 131.84,
         "dayLow": 123.31,
-        "yearHigh": 131.82,
+        "yearHigh": 131.84,
         "yearLow": 73.85,
         "weekSeries": [
           126.0,
@@ -25851,7 +25851,7 @@
               ],
               [
                 1797359400,
-                129.039993
+                129.059998
               ],
               [
                 1797359700,
@@ -25891,7 +25891,7 @@
               ],
               [
                 1797362400,
-                129.505005
+                129.509995
               ],
               [
                 1797362700,
@@ -26092,9 +26092,9 @@
         "assetType": "Stock",
         "category": "AI + Compute",
         "currency": "USD",
-        "dayHigh": 131.82,
+        "dayHigh": 131.84,
         "dayLow": 123.31,
-        "yearHigh": 131.82,
+        "yearHigh": 131.84,
         "yearLow": 73.85,
         "weekSeries": [
           126.0,
@@ -26302,7 +26302,7 @@
               ],
               [
                 1797359400,
-                129.039993
+                129.059998
               ],
               [
                 1797359700,
@@ -26342,7 +26342,7 @@
               ],
               [
                 1797362400,
-                129.505005
+                129.509995
               ],
               [
                 1797362700,
