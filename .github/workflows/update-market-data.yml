@@ -52,7 +52,7 @@ jobs:
         if: steps.close_report.outputs.build == 'true' || github.event_name == 'workflow_dispatch'
         run: python scripts/build_closing_report.py
       - name: Check history windows
-        run: python scripts/test_market_history.py
+        run: python scripts/test_market_history.py && python scripts/test_snapshot_outage.py
       - name: Commit changed data
         run: |
           if git diff --quiet -- data/watchlist.json data/closing-report.json assets/innerg-closing-bell.png; then

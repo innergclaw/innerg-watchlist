@@ -6,10 +6,12 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import random
 import math
 import pathlib
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -111,14 +113,50 @@ def identity(symbol: str, sector: str) -> dict:
     return {"assetType": asset_type(symbol, sector), "category": SECTOR_NAMES[sector]}
 
 
+# Yahoo rate limits (HTTP 429) are transient. Retry with exponential backoff
+# plus jitter, and honor Retry-After when Yahoo sends a sane value.
+RETRY_STATUSES = {429, 500, 502, 503, 504}
+MAX_ATTEMPTS = 5
+BASE_DELAY_SECONDS = 2.0
+MAX_DELAY_SECONDS = 30.0
+
+
+def retry_delay(attempt: int, retry_after: str | None = None) -> float:
+    """Delay before retry number attempt (0-based): 2, 4, 8, 16 s plus up to 50% jitter."""
+    if retry_after:
+        try:
+            seconds = float(retry_after)
+            if 0 < seconds <= MAX_DELAY_SECONDS:
+                return seconds + random.uniform(0, 1)
+        except ValueError:
+            pass
+    delay = min(MAX_DELAY_SECONDS, BASE_DELAY_SECONDS * (2 ** attempt))
+    return delay + random.uniform(0, delay / 2)
+
+
 def request_json(url: str, body: dict | None = None) -> dict | list:
     data = json.dumps(body).encode() if body else None
     headers = {"User-Agent": USER_AGENT}
     if body:
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(request, timeout=25) as response:
-        return json.load(response)
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RETRY_STATUSES or attempt == MAX_ATTEMPTS - 1:
+                raise
+            delay = retry_delay(attempt, exc.headers.get("Retry-After") if exc.headers else None)
+            print(f"HTTP {exc.code} from Yahoo; retry {attempt + 1}/{MAX_ATTEMPTS - 1} in {delay:.1f}s")
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt == MAX_ATTEMPTS - 1:
+                raise
+            delay = retry_delay(attempt)
+            print(f"Network error from Yahoo ({type(exc).__name__}); retry {attempt + 1}/{MAX_ATTEMPTS - 1} in {delay:.1f}s")
+            time.sleep(delay)
+    raise RuntimeError("unreachable")
 
 
 def clean(value):
@@ -234,6 +272,63 @@ def unavailable(symbol, name, sector, message):
     }
 
 
+# Guard against publishing an outage. On Dec 10 and Dec 15, 2026 Yahoo answered
+# HTTP 429 for every symbol, the script wrote all 56 assets as unavailable, the
+# job still passed, and the deploy verify then failed on the empty charts.
+# Threshold: if 50% or more of the assets are unavailable after retries, keep
+# the previous snapshot and fail. A real snapshot has had at most a handful of
+# unavailable symbols; half the list means a provider-wide failure, and the
+# public charts, weekly mover, and closing report would all be degraded. Below
+# the threshold the run publishes, but each failed asset keeps its last good
+# record so one bad symbol does not blank its chart.
+OUTAGE_UNAVAILABLE_SHARE = 0.5
+
+
+class SnapshotOutage(RuntimeError):
+    pass
+
+
+def load_previous(path: pathlib.Path) -> dict:
+    try:
+        previous = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return previous if isinstance(previous, dict) else {}
+
+
+def guard_outage(assets: list[dict], previous: dict) -> list[dict]:
+    """Return assets to publish, carrying forward last good records for failed ones.
+
+    Raises SnapshotOutage when the unavailable share reaches the threshold.
+    """
+    if not assets:
+        raise SnapshotOutage("No assets were fetched")
+    failed = [item for item in assets if item.get("status") != "ok"]
+    share = len(failed) / len(assets)
+    if share >= OUTAGE_UNAVAILABLE_SHARE:
+        reasons = sorted({item.get("error", "") for item in failed if item.get("error")})
+        raise SnapshotOutage(
+            f"{len(failed)}/{len(assets)} assets unavailable after retries ({share:.0%}); "
+            f"keeping previous snapshot. Reasons: {'; '.join(reasons)[:200]}"
+        )
+    previous_ok = {
+        item.get("symbol"): item
+        for item in previous.get("assets", [])
+        if isinstance(item, dict) and item.get("status") == "ok"
+    }
+    merged = []
+    for item in assets:
+        if item.get("status") != "ok" and item["symbol"] in previous_ok:
+            carried = dict(previous_ok[item["symbol"]])
+            carried["stale"] = True
+            carried["staleReason"] = item.get("error", "unavailable")
+            print(f"{item['symbol']}: unavailable this run; kept previous good record")
+            merged.append(carried)
+        else:
+            merged.append(item)
+    return merged
+
+
 def main():
     assets = []
     for symbol, name, sector, provider_symbol in ASSETS:
@@ -244,6 +339,13 @@ def main():
         assets.append(item)
         print(f"{symbol}: {item['status']}")
         time.sleep(0.08)
+
+    previous = load_previous(OUTPUT)
+    try:
+        assets = guard_outage(assets, previous)
+    except SnapshotOutage as exc:
+        print(f"::error::Snapshot outage: {exc}")
+        raise SystemExit(1)
 
     now = dt.datetime.now(dt.timezone.utc)
     def ranked(items):
