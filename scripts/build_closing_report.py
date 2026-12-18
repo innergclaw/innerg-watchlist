@@ -163,6 +163,18 @@ def main() -> None:
         "sources": snapshot.get("sources", []),
         "disclaimer": "Research and education only. Prices can be delayed.",
     }
+    # Keep the stored report (and its generatedAt) when the session and rankings
+    # are unchanged, so repeated runs do not churn commits or the graphic.
+    if REPORT.exists() and GRAPHIC.exists():
+        try:
+            existing = json.loads(REPORT.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            existing = None
+        if isinstance(existing, dict):
+            strip = lambda d: {k: v for k, v in d.items() if k != "generatedAt"}
+            if strip(existing) == strip(payload):
+                print(f"{REPORT.relative_to(ROOT)} already covers {market_date.isoformat()}; unchanged")
+                return
     REPORT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     render_graphic(payload)
     print(f"Built {REPORT.relative_to(ROOT)} and {GRAPHIC.relative_to(ROOT)}")
