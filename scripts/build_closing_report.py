@@ -7,9 +7,8 @@ import datetime as dt
 import json
 import math
 import pathlib
+import sys
 from zoneinfo import ZoneInfo
-
-from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WATCHLIST = ROOT / "data" / "watchlist.json"
@@ -87,7 +86,7 @@ def rank_assets(assets: list[dict], market_date: dt.date) -> tuple[list[dict], l
     return [report_item(*row) for row in gainers], [report_item(*row) for row in losers]
 
 
-def fit(draw: ImageDraw.ImageDraw, text: str, font_path: pathlib.Path, size: int, max_width: int) -> ImageFont.FreeTypeFont:
+def fit(draw, text: str, font_path: pathlib.Path, size: int, max_width: int):
     while size > 16:
         font = ImageFont.truetype(str(font_path), size)
         if draw.textbbox((0, 0), text, font=font)[2] <= max_width:
@@ -96,7 +95,7 @@ def fit(draw: ImageDraw.ImageDraw, text: str, font_path: pathlib.Path, size: int
     return ImageFont.truetype(str(font_path), size)
 
 
-def truncate(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_width: int) -> str:
+def truncate(draw, text: str, font, max_width: int) -> str:
     if draw.textlength(text, font=font) <= max_width:
         return text
     shortened = text
@@ -106,6 +105,8 @@ def truncate(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont,
 
 
 def render_graphic(report: dict) -> None:
+    from PIL import Image, ImageDraw, ImageFont
+
     width, height = 1600, 900
     image = Image.new("RGB", (width, height), "#151513")
     draw = ImageDraw.Draw(image)
@@ -145,14 +146,31 @@ def render_graphic(report: dict) -> None:
     draw.text((76, 840), "RANKED BY REGULAR-SESSION DAILY % CHANGE  •  CRYPTO EXCLUDED", font=small, fill="#aaa9a1")
     draw.text((1524, 818), "RESEARCH ONLY", font=eyebrow, fill="#caff37", anchor="ra")
     GRAPHIC.parent.mkdir(parents=True, exist_ok=True)
-    image.save(GRAPHIC, optimize=True)
+    temporary = GRAPHIC.with_name(f".{GRAPHIC.name}.tmp.png")
+    try:
+        image.save(temporary, format="PNG", optimize=True)
+        temporary.replace(GRAPHIC)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
 
 
 def main() -> None:
     snapshot = json.loads(WATCHLIST.read_text(encoding="utf-8"))
     generated = dt.datetime.now(dt.timezone.utc)
-    market_date = latest_completed_market_date(snapshot["assets"], generated)
-    gainers, losers = rank_assets(snapshot["assets"], market_date)
+    try:
+        market_date = latest_completed_market_date(snapshot["assets"], generated)
+        gainers, losers = rank_assets(snapshot["assets"], market_date)
+    except ValueError as exc:
+        # An all-unavailable snapshot has no completed session. Leave the published
+        # report and graphic alone instead of raising (run 50425444362 crashed here
+        # after Yahoo returned nothing for every symbol).
+        print(
+            f"Closing report unchanged: {exc}. "
+            "Keeping the last good data/closing-report.json and graphic.",
+            file=sys.stderr,
+        )
+        return
     payload = {
         "marketDate": market_date.isoformat(),
         "generatedAt": generated.isoformat().replace("+00:00", "Z"),
@@ -163,9 +181,23 @@ def main() -> None:
         "sources": snapshot.get("sources", []),
         "disclaimer": "Research and education only. Prices can be delayed.",
     }
-    REPORT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    temporary = REPORT.with_name(f".{REPORT.name}.tmp")
+    try:
+        temporary.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(REPORT)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
     render_graphic(payload)
-    print(f"Built {REPORT.relative_to(ROOT)} and {GRAPHIC.relative_to(ROOT)}")
+    print(f"Built {display_path(REPORT)} and {display_path(GRAPHIC)}")
+
+
+def display_path(path: pathlib.Path) -> str:
+    try:
+        return str(path.relative_to(ROOT))
+    except ValueError:
+        return str(path)
 
 
 if __name__ == "__main__":
