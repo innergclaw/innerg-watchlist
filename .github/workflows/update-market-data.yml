@@ -53,6 +53,8 @@ jobs:
         run: python scripts/build_closing_report.py
       - name: Check history windows
         run: python scripts/test_market_history.py
+      - name: Check snapshot outage handling
+        run: python scripts/test_snapshot_outage.py
       - name: Commit changed data
         run: |
           if git diff --quiet -- data/watchlist.json data/closing-report.json assets/innerg-closing-bell.png; then
