@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:38:57.185053Z",
+  "generatedAt": "2026-12-24T19:55:09.554092Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -369,7 +369,7 @@
       "category": "AI + Compute",
       "currency": "USD",
       "dayHigh": 187.08,
-      "dayLow": 183.35,
+      "dayLow": 183.42,
       "yearHigh": 452.7,
       "yearLow": 100.02,
       "weekSeries": [
@@ -6031,7 +6031,7 @@
             ],
             [
               1798134000,
-              8.5836
+              8.585
             ],
             [
               1798134300,
@@ -6629,7 +6629,7 @@
             ],
             [
               1798131000,
-              31.870001
+              31.8601
             ],
             [
               1798131300,
@@ -17444,7 +17444,7 @@
             ],
             [
               1798129200,
-              20.519501
+              20.5194
             ],
             [
               1798129500,
