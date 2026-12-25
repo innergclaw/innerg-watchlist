@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:55:09.554092Z",
+  "generatedAt": "2026-12-25T00:05:11.877477Z",
   "marketLabel": "Latest scheduled snapshot",
   "sources": [
     "Yahoo Finance chart data"
@@ -4252,7 +4252,7 @@
       "assetType": "Stock",
       "category": "Platforms + Fintech",
       "currency": "USD",
-      "dayHigh": 96.14,
+      "dayHigh": 96.13,
       "dayLow": 95.16,
       "yearHigh": 114.53,
       "yearLow": 83.96,
@@ -4570,7 +4570,7 @@
       "category": "Platforms + Fintech",
       "currency": "USD",
       "dayHigh": 400.31,
-      "dayLow": 393.5,
+      "dayLow": 393.51,
       "yearHigh": 400.31,
       "yearLow": 158.83,
       "weekSeries": [
@@ -7134,7 +7134,7 @@
       "category": "Energy + Commodities",
       "currency": "USD",
       "dayHigh": 45.575,
-      "dayLow": 44.56,
+      "dayLow": 44.68,
       "yearHigh": 66.84,
       "yearLow": 39.72,
       "weekSeries": [
@@ -7451,7 +7451,7 @@
       "category": "Energy + Commodities",
       "currency": "USD",
       "dayHigh": 136.89,
-      "dayLow": 135.21,
+      "dayLow": 135.275,
       "yearHigh": 154.28,
       "yearLow": 90.75,
       "weekSeries": [
@@ -7768,7 +7768,7 @@
       "category": "Energy + Commodities",
       "currency": "USD",
       "dayHigh": 51.49,
-      "dayLow": 50.73,
+      "dayLow": 50.75,
       "yearHigh": 56.43,
       "yearLow": 46.66,
       "weekSeries": [
@@ -8402,7 +8402,7 @@
       "category": "Agriculture + Materials",
       "currency": "USD",
       "dayHigh": 17.142,
-      "dayLow": 17.03,
+      "dayLow": 17.04,
       "yearHigh": 20.43,
       "yearLow": 16.37,
       "weekSeries": [
@@ -8622,7 +8622,7 @@
       "assetType": "ETF",
       "category": "Agriculture + Materials",
       "currency": "USD",
-      "dayHigh": 10.78,
+      "dayHigh": 10.765,
       "dayLow": 10.715,
       "yearHigh": 12.5,
       "yearLow": 8.97,
@@ -9217,7 +9217,7 @@
       "category": "Agriculture + Materials",
       "currency": "USD",
       "dayHigh": 47.295,
-      "dayLow": 46.84,
+      "dayLow": 46.895,
       "yearHigh": 83.94,
       "yearLow": 42.61,
       "weekSeries": [
@@ -9851,7 +9851,7 @@
       "category": "Agriculture + Materials",
       "currency": "USD",
       "dayHigh": 67.41,
-      "dayLow": 66.66,
+      "dayLow": 66.695,
       "yearHigh": 85.36,
       "yearLow": 58.74,
       "weekSeries": [
@@ -11079,7 +11079,7 @@
       "category": "Industrials + Cyclicals",
       "currency": "USD",
       "dayHigh": 66.04,
-      "dayLow": 64.71,
+      "dayLow": 64.72,
       "yearHigh": 101.24,
       "yearLow": 37.15,
       "weekSeries": [
@@ -13638,7 +13638,7 @@
       "assetType": "ETF",
       "category": "Industrials + Cyclicals",
       "currency": "USD",
-      "dayHigh": 44.955,
+      "dayHigh": 44.95,
       "dayLow": 44.59,
       "yearHigh": 46.07,
       "yearLow": 33.23,
